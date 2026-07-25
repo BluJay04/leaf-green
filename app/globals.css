@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F9F6F0; /* Off-white/cream */
+  --foreground: #2C2621; /* Dark brownish gray for text */
+  --primary: #8D021F; /* Paprika red */
+  --primary-foreground: #FFFFFF;
+  --secondary: #F4C430; /* Saffron yellow */
+  --secondary-foreground: #2C2621;
+  --accent: #E2725B; /* Warm terracotta */
+  --accent-foreground: #FFFFFF;
+  --muted: #414C3B; /* Cardamom green */
+  --muted-foreground: #FFFFFF;
+  --border: #E5E0D8;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  /* For this premium vibe we'll stick to one color scheme or slightly tweak it for dark mode. */
+  /* If the user wants a full dark mode, we can invert these, but earthy tones work best consistently. */
+  :root {
+    --background: #1C1917; /* Very dark stone */
+    --foreground: #F9F6F0;
+    --border: #332F2C;
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
